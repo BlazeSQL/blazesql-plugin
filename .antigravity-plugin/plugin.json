@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "blazesql",
+  "displayName": "BlazeSQL",
+  "version": "0.1.0",
+  "description": "Query connected SQL databases with plain English, inspect schemas, reuse saved analyses, and build charts through OAuth sign-in.",
+  "logo": "assets/logo-square.svg",
+  "suggestedPrompts": [
+    "Explore my database schema and summarize the key tables",
+    "Find saved queries or dashboards related to revenue",
+    "Query monthly active users for the last 6 months and chart the trend"
+  ],
+  "author": {
+    "name": "BlazeSQL",
+    "email": "justus@blazesql.com",
+    "url": "https://www.blazesql.com"
+  },
+  "homepage": "https://www.blazesql.com",
+  "repository": "https://github.com/BlazeSQL/blazesql-plugin",
+  "license": "MIT",
+  "keywords": [
+    "blazesql",
+    "sql",
+    "database",
+    "analytics",
+    "business-intelligence",
+    "postgresql",
+    "mysql",
+    "snowflake",
+    "bigquery",
+    "mcp"
+  ]
+}

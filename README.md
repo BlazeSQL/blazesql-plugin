@@ -23,7 +23,7 @@ other SQL databases connected through BlazeSQL.
 
 ## How to connect
 
-1. Install the plugin in Cursor or another compatible plugin host.
+1. Install the plugin in Antigravity, Cursor, or another compatible plugin host.
 2. On first use, sign in with BlazeSQL through the OAuth flow.
 3. Pick the BlazeSQL database you want the MCP connection to use.
 4. Ask a question, inspect a saved analysis, or request a chart.
