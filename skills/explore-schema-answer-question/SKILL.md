@@ -1,6 +1,6 @@
 ---
 name: explore-schema-answer-question
-description: Explore a BlazeSQL database schema, identify the right tables and columns, and answer a user question with a read-only SQL query. Use when the user needs new analysis instead of an existing saved query or dashboard.
+description: Answer a question about data in a connected SQL database, such as SQL Server, Azure SQL, Oracle, MySQL, PostgreSQL, Snowflake or BigQuery. Explore the schema, identify the right tables and columns, and run a read-only SQL query. Use when the user needs new analysis instead of an existing saved query or dashboard.
 ---
 
 # Explore Schema And Answer A Question

@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "blazesql",
   "displayName": "BlazeSQL",
-  "version": "0.1.0",
-  "description": "Query connected SQL databases with plain English, inspect schemas, reuse saved analyses, and build charts through OAuth sign-in.",
+  "version": "0.1.1",
+  "description": "Query your SQL database in plain English. Works with Microsoft SQL Server (MSSQL), Azure SQL, Oracle, SAP HANA, MariaDB, MySQL, PostgreSQL, Amazon Redshift, AWS Athena, Snowflake, Google BigQuery, Databricks and ClickHouse. Explore schemas, reuse saved reports, and add charts to dashboards. Queries are read-only.",
   "logo": "assets/logo-square.svg",
   "suggestedPrompts": [
     "Explore my database schema and summarize the key tables",
